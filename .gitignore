@@ -1,0 +1,14 @@
+build/
+dist/
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
